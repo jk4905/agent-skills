@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7358864b-aaa2-43de-8e7e-abba018d09ce",
+  "path": "impeccable",
+  "path_key": "impeccable",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "pbakaus/impeccable/impeccable",
+    "subpath": ".agents/skills/impeccable",
+    "branch": null
+  }
+}
