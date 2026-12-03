@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b760576c-050c-4513-b00e-e509c9b663be",
+  "path": "internal-comms",
+  "path_key": "internal-comms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/internal-comms",
+    "subpath": "skills/internal-comms",
+    "branch": null
+  }
+}

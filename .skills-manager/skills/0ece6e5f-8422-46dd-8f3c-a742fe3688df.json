@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ece6e5f-8422-46dd-8f3c-a742fe3688df",
+  "path": "doc-coauthoring",
+  "path_key": "doc-coauthoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/doc-coauthoring",
+    "subpath": "skills/doc-coauthoring",
+    "branch": null
+  }
+}
