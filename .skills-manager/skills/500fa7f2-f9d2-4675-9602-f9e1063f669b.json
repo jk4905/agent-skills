@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "500fa7f2-f9d2-4675-9602-f9e1063f669b",
+  "path": "dbs",
+  "path_key": "dbs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "dontbesilent2025/dbskill/dbs",
+    "subpath": "skills/dbs",
+    "branch": null
+  }
+}

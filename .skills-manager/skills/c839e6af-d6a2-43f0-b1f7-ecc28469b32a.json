@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c839e6af-d6a2-43f0-b1f7-ecc28469b32a",
+  "path": "dbs-ai-check",
+  "path_key": "dbs-ai-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "dontbesilent2025/dbskill/dbs-ai-check",
+    "subpath": "skills/dbs-ai-check",
+    "branch": null
+  }
+}
