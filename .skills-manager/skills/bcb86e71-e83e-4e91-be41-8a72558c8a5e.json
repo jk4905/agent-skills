@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcb86e71-e83e-4e91-be41-8a72558c8a5e",
+  "path": "dbs-diagnosis",
+  "path_key": "dbs-diagnosis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "dontbesilent2025/dbskill/dbs-diagnosis",
+    "subpath": "skills/dbs-diagnosis",
+    "branch": null
+  }
+}

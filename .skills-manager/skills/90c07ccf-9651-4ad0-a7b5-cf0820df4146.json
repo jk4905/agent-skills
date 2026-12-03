@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90c07ccf-9651-4ad0-a7b5-cf0820df4146",
+  "path": "dbs-report",
+  "path_key": "dbs-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "dontbesilent2025/dbskill/dbs-report",
+    "subpath": "skills/dbs-report",
+    "branch": null
+  }
+}
