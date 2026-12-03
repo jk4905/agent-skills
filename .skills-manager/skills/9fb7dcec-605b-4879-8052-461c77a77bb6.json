@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fb7dcec-605b-4879-8052-461c77a77bb6",
+  "path": "dbs-jtbd",
+  "path_key": "dbs-jtbd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "dontbesilent2025/dbskill/dbs-jtbd",
+    "subpath": "skills/dbs-jtbd",
+    "branch": null
+  }
+}
