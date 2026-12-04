@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0867a8ff-8753-48c0-afc8-d7a0e6c31d49",
+  "path": "llm-wiki-4",
+  "path_key": "llm-wiki-4",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "nousresearch/hermes-agent/llm-wiki",
+    "subpath": "optional-skills/research/llm-wiki",
+    "branch": null
+  }
+}
