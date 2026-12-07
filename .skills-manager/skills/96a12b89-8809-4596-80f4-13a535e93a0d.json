@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96a12b89-8809-4596-80f4-13a535e93a0d",
+  "path": "knowledge-wiki",
+  "path_key": "knowledge-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki",
+    "subpath": "managed-agents/knowledge-wiki",
+    "branch": "main"
+  }
+}
