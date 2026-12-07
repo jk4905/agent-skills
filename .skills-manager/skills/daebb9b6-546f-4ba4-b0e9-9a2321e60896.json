@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daebb9b6-546f-4ba4-b0e9-9a2321e60896",
+  "path": "darwin-skill",
+  "path_key": "darwin-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "alchaincyf/darwin-skill/darwin-skill",
+    "subpath": null,
+    "branch": null
+  }
+}
