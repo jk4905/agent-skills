@@ -1,3 +1,8 @@
+---
+name: knowledge-wiki
+description: Setting up and running the knowledge-wiki Managed Agents quickstart.
+---
+
 # Setting up the knowledge-wiki quickstart
 
 Follow these steps in order when the user asks you to set up or run
