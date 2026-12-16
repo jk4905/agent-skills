@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff6a517c-700c-45a1-9540-a75ba167b8d9",
+  "path": "ego-browser",
+  "path_key": "ego-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "citrolabs/ego-lite/ego-browser",
+    "subpath": "skills/ego-browser",
+    "branch": null
+  }
+}
