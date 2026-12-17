@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "824c26eb-1e92-47b3-b06f-753b686c701c",
+  "path": "status-report",
+  "path_key": "status-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/knowledge-work-plugins/status-report",
+    "subpath": "operations/skills/status-report",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0911e8ae-63a4-438a-9e2a-73d0cc1b0e15",
+  "path": "data-storytelling",
+  "path_key": "data-storytelling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "wshobson/agents/data-storytelling",
+    "subpath": "plugins/business-analytics/skills/data-storytelling",
+    "branch": null
+  }
+}
