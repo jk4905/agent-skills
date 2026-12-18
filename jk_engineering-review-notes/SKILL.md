@@ -1,5 +1,5 @@
 ---
-name: engineering-review-notes
+name: jk_engineering-review-notes
 description: 按个人研发习惯做技术方案设计、技术选型对比、按需求对照 diff 的业务回归审查、评审改稿和研发成果汇报。适合“怎么最小改动”“只比较方案”“这次改动误伤了哪些入口”“给老板讲清评测收益”。排除纯 PRD 澄清、线上故障处置、Git 合并发布、普通文案润色。
 ---
 

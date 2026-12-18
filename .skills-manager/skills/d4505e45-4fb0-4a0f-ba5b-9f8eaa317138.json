@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "skill_id": "815782b5-31f1-4e94-87de-ce2341543708",
-  "path": "review-requirement",
-  "path_key": "review-requirement",
+  "skill_id": "d4505e45-4fb0-4a0f-ba5b-9f8eaa317138",
+  "path": "jk_engineering-review-notes",
+  "path_key": "jk_engineering-review-notes",
   "enabled": true,
   "tags": [],
   "source": {

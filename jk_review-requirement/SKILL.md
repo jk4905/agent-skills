@@ -1,5 +1,5 @@
 ---
-name: review-requirement
+name: jk_review-requirement
 description: 评审 PRD、需求变更和业务规则，找遗漏、冲突、覆盖误伤、验收边界及真正要问产品的问题。适用于“过一下需求”“哪些场景容易漏”“还有什么要确认”。纯翻译、排版和实现后的代码审查无需触发。
 ---
 

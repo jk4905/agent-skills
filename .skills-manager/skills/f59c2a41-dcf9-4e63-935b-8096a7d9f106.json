@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "skill_id": "9766d046-6c84-4796-b389-8b3152c336b5",
-  "path": "triage-production-incident",
-  "path_key": "triage-production-incident",
+  "skill_id": "f59c2a41-dcf9-4e63-935b-8096a7d9f106",
+  "path": "jk_review-requirement",
+  "path_key": "jk_review-requirement",
   "enabled": true,
   "tags": [],
   "source": {

@@ -1,5 +1,5 @@
 ---
-name: triage-production-incident
+name: jk_triage-production-incident
 description: 排查线上异常、生产告警、MQ 积压、缓存旧值、发布后故障或真实联调异常，核实影响与恢复，写可发群的故障进展和复盘。适用“现在恢复了吗”“先怎么止损”“这次事故如何同步”。普通本地调试、概念问答、日常周报无需触发。
 ---
 

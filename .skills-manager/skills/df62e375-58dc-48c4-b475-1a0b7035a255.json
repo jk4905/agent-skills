@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "skill_id": "ec50d826-95ad-4e35-87fe-9546ceecafed",
-  "path": "multi-repo-delivery",
-  "path_key": "multi-repo-delivery",
+  "skill_id": "df62e375-58dc-48c4-b475-1a0b7035a255",
+  "path": "jk_multi-repo-delivery",
+  "path_key": "jk_multi-repo-delivery",
   "enabled": true,
   "tags": [],
   "source": {
