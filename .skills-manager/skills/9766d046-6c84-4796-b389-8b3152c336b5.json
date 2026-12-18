@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9766d046-6c84-4796-b389-8b3152c336b5",
+  "path": "triage-production-incident",
+  "path_key": "triage-production-incident",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

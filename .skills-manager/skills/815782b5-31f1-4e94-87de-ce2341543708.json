@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "815782b5-31f1-4e94-87de-ce2341543708",
+  "path": "review-requirement",
+  "path_key": "review-requirement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
