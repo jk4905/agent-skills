@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1348a3e9-dd9b-4d7e-9b18-f05249aca35a",
+  "path": "skill-vetter",
+  "path_key": "skill-vetter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "useai-pro/openclaw-skills-security/skill-vetter",
+    "subpath": "skills/skill-vetter",
+    "branch": null
+  }
+}
