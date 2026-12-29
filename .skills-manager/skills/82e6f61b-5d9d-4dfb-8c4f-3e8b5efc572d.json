@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "82e6f61b-5d9d-4dfb-8c4f-3e8b5efc572d",
+  "path": "bro",
+  "path_key": "bro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack/skills/bro",
+    "subpath": "pstack/skills/bro",
+    "branch": "main",
+    "revision": "21a2ea88a5d73022a8f8079f6a710399e343113b"
+  }
+}
