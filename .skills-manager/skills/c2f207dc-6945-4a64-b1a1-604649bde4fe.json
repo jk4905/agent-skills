@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "yizhiyanhua-ai/fireworks-tech-graph/fireworks-tech-graph",
     "subpath": "skills/fireworks-tech-graph",
-    "branch": null,
-    "revision": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823"
+    "branch": null
   }
 }
