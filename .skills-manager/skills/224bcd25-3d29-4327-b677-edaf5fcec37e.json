@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "qianwenflow/qwskill/qws-zoom-out",
     "subpath": "skills/qws-zoom-out",
-    "branch": null,
-    "revision": "bfb913474e907c8fcb231477bc05b84c323b5ae4"
+    "branch": null
   }
 }

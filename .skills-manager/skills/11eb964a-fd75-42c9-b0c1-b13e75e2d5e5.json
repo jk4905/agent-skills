@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "cursor/plugins/automate-me",
     "subpath": "harness/pstack/claude-code/skills/automate-me",
-    "branch": null,
-    "revision": "572c11662fb2a377c3704d21a73bd0ab1034459f"
+    "branch": null
   }
 }
