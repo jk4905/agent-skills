@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "addyosmani/agent-skills/constraint-driven-development",
     "subpath": "skills/constraint-driven-development",
-    "branch": null,
-    "revision": "702dac3bb2282d8c88c003acb15070e21331cd08"
+    "branch": null
   }
 }

@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "cursor/plugins/create-verification-skill",
     "subpath": "harness/pstack/claude-code/skills/create-verification-skill",
-    "branch": null,
-    "revision": "21a2ea88a5d73022a8f8079f6a710399e343113b"
+    "branch": null
   }
 }
