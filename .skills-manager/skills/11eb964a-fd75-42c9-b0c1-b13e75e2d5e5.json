@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11eb964a-fd75-42c9-b0c1-b13e75e2d5e5",
+  "path": "automate-me",
+  "path_key": "automate-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/automate-me",
+    "subpath": "harness/pstack/claude-code/skills/automate-me",
+    "branch": null
+  }
+}
