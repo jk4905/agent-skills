@@ -9,7 +9,6 @@
     "type": "git",
     "ref": "https://github.com/cursor/plugins/tree/main/pstack/skills/bro",
     "subpath": "pstack/skills/bro",
-    "branch": "main",
-    "revision": "21a2ea88a5d73022a8f8079f6a710399e343113b"
+    "branch": "main"
   }
 }
