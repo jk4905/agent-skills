@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "astro-han/karpathy-llm-wiki/karpathy-llm-wiki",
     "subpath": null,
-    "branch": null,
-    "revision": "eafcc77001e496cc43499e4923b663aec722c813"
+    "branch": null
   }
 }

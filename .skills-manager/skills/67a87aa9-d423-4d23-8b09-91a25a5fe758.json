@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "mattpocock/skills/prototype",
     "subpath": "skills/engineering/prototype",
-    "branch": null,
-    "revision": "558baad362af1352fb24c7998d758ba15ed8d581"
+    "branch": null
   }
 }
