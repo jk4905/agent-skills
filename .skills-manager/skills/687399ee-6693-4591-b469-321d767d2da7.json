@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "101-skills/superpowers/ai-video-generation",
     "subpath": "tools/video/ai-video-generation",
-    "branch": null,
-    "revision": "1cab7edf0c80983dd283d92400c15b892866cc87"
+    "branch": null
   }
 }

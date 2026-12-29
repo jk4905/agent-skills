@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "dontbesilent2025/dbskill/dbs-report",
     "subpath": "skills/dbs-report",
-    "branch": null,
-    "revision": "d102fa09dabe5cb7f547c8bf7918c6d6e727cd12"
+    "branch": null
   }
 }
