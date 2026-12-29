@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "32b7f030-ec63-4290-978d-6647fa12d3cc",
+  "path": "correct",
+  "path_key": "correct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/correct",
+    "subpath": "harness/pstack/claude-code/skills/correct",
+    "branch": null,
+    "revision": "21a2ea88a5d73022a8f8079f6a710399e343113b"
+  }
+}

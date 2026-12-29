@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5c49026-3c66-40de-b5eb-dce1fdd8b01a",
+  "path": "to-tickets",
+  "path_key": "to-tickets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/to-tickets",
+    "subpath": "skills/engineering/to-tickets",
+    "branch": null,
+    "revision": "558baad362af1352fb24c7998d758ba15ed8d581"
+  }
+}
