@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "kepano/obsidian-skills/obsidian-markdown",
     "subpath": "plugins/obsidian/skills/obsidian-markdown",
-    "branch": null
+    "branch": null,
+    "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
   }
 }

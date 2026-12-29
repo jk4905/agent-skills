@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "alirezarezvani/claude-skills/llm-wiki",
     "subpath": "engineering/llm-wiki/skills/llm-wiki",
-    "branch": null
+    "branch": null,
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61"
   }
 }

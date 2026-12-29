@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "flowkit-labs/skills/reddit-automation",
     "subpath": "reddit-automation",
-    "branch": null
+    "branch": null,
+    "revision": "90c852bee7aaf90a914b0ac066264a12690ed8ac"
   }
 }

@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "wshobson/agents/data-storytelling",
     "subpath": "plugins/business-analytics/skills/data-storytelling",
-    "branch": null
+    "branch": null,
+    "revision": "6bd882757248cbe78282d8625b61fec169bf3045"
   }
 }

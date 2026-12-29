@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "kepano/obsidian-skills/obsidian-bases",
     "subpath": "plugins/obsidian/skills/obsidian-bases",
-    "branch": null
+    "branch": null,
+    "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
   }
 }

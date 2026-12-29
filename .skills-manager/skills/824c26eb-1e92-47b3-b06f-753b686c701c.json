@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "anthropics/knowledge-work-plugins/status-report",
     "subpath": "operations/skills/status-report",
-    "branch": null
+    "branch": null,
+    "revision": "cda82fc853026cda5cfac488ea6d931cf5c89859"
   }
 }

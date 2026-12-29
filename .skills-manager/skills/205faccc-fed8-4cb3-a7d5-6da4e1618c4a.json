@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "muxuuu/serenity-skill/serenity-skill",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "193e409c6ec6acad8e52c29c0570470ed83e3eae"
   }
 }

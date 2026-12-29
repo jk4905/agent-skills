@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "vercel-labs/agent-skills/web-design-guidelines",
     "subpath": "skills/web-design-guidelines",
-    "branch": null
+    "branch": null,
+    "revision": "18e8440f8e9eebe072fe1617bf19af957e942a97"
   }
 }

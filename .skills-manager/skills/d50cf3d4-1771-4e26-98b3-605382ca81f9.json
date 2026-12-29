@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "jimliu/baoyu-skills/baoyu-infographic",
     "subpath": "skills/baoyu-infographic",
-    "branch": null
+    "branch": null,
+    "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c"
   }
 }

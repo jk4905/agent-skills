@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "addyosmani/agent-skills/planning-and-task-breakdown",
     "subpath": "skills/planning-and-task-breakdown",
-    "branch": null
+    "branch": null,
+    "revision": "702dac3bb2282d8c88c003acb15070e21331cd08"
   }
 }

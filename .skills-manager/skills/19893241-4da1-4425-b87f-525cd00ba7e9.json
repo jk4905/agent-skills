@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "dannymac180/skills/be-ambitious",
     "subpath": "be-ambitious",
-    "branch": null
+    "branch": null,
+    "revision": "c664d65d44b9a222ff0e928cd814f8627957166e"
   }
 }

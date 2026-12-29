@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "cocoon-ai/architecture-diagram-generator/architecture-diagram",
     "subpath": "architecture-diagram",
-    "branch": null
+    "branch": null,
+    "revision": "4b9087d55268c79a935105439dbcd37b630fc3f3"
   }
 }

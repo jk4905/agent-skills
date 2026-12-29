@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "tavily-ai/skills/tavily-search",
     "subpath": "skills/core/tavily-search",
-    "branch": null
+    "branch": null,
+    "revision": "7805c202e844e1542d54a2458dbcec8e08245eef"
   }
 }

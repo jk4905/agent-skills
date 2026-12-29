@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "alchaincyf/darwin-skill/darwin-skill",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "753ad572714a7d31045dd93d02ae888c398075f4"
   }
 }

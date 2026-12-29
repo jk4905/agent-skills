@@ -9,6 +9,7 @@
     "type": "git",
     "ref": "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki",
     "subpath": "managed-agents/knowledge-wiki",
-    "branch": "main"
+    "branch": "main",
+    "revision": "9089c6a3c9cee90dcc882aacad5a7b79589d890d"
   }
 }
