@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "cursor/plugins/in-your-own-words",
     "subpath": "harness/pstack/claude-code/skills/in-your-own-words",
-    "branch": null,
-    "revision": "af458a9b16b38f5777f6961c27cd628910380dfa"
+    "branch": null
   }
 }
