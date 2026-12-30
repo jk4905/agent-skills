@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "useai-pro/openclaw-skills-security/skill-vetter",
     "subpath": "skills/skill-vetter",
-    "branch": null,
-    "revision": "4645f2d047d63e0682b01745d9fc07720110d386"
+    "branch": null
   }
 }

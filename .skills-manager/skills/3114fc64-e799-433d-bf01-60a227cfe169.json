@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "oil-oil/oil-ui/oil-ui",
     "subpath": null,
-    "branch": null,
-    "revision": "38950fa93346c9f60abde8e774b3a67da6fb3332"
+    "branch": null
   }
 }
