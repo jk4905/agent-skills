@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "cursor/plugins/no-prose",
     "subpath": "harness/pstack/claude-code/skills/no-prose",
-    "branch": null,
-    "revision": "6806285baa693aa11896f68bdb1b9d12d54ff779"
+    "branch": null
   }
 }
