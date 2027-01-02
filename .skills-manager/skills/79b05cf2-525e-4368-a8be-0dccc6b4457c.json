@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "alchaincyf/nuwa-skill/huashu-nuwa",
     "subpath": null,
-    "branch": null,
-    "revision": "7f7e6e191ef09ed598e534886b7031158675d19b"
+    "branch": null
   }
 }

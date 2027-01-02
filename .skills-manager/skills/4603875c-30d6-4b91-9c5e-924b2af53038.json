@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
     "subpath": ".claude/skills/ui-ux-pro-max",
-    "branch": null,
-    "revision": "06e6878af77ac4043691a4eefed5063b56679892"
+    "branch": null
   }
 }

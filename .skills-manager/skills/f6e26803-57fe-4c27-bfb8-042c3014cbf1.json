@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "mattpocock/skills/setup-matt-pocock-skills",
     "subpath": "skills/engineering/setup-matt-pocock-skills",
-    "branch": null,
-    "revision": "0e33f2a861af32d7811f77f3ba76fdbd6726e003"
+    "branch": null
   }
 }

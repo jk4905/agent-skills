@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "tt-a1i/archify/archify-review",
     "subpath": ".agents/skills/archify-review",
-    "branch": null,
-    "revision": "18a8c777e911082ad66c49d8f352e94b750107b1"
+    "branch": null
   }
 }

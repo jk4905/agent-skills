@@ -9,7 +9,6 @@
     "type": "skillssh",
     "ref": "cursor/plugins/sharpen",
     "subpath": "harness/pstack/claude-code/skills/sharpen",
-    "branch": null,
-    "revision": "a5edb84a705ff364f9892d4489bde657e4a99cfe"
+    "branch": null
   }
 }
